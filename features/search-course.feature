@@ -11,5 +11,5 @@ Feature: Student Course Search
     Then The Student should be redirected to the Hebat system's "Home" page
 
   Scenario: Successful Search for an Existing Course
-    When The Student enters "Pembangunan Perangkat Lunak" into the "Search" field
-    Then The Student should see the course "2025Ganjil - SII318 - Pembangunan Perangkat Lunak - S1 - Sistem Informasi - 2021 - I1" in the results
+    When The Student enters "Keamanan Sistem Informasi" into the "Search" field
+    Then The Student should see the course "2025Ganjil - SIS309 - Keamanan Sistem Informasi - S1 - Sistem Informasi - 2021 - I2" in the results

@@ -8,19 +8,19 @@ import time
 
 # === 1. KONSTANTA (SUDAH BENAR) ===
 DASHBOARD_URL = "https://hebat.elearning.unair.ac.id/my/courses.php"
-PPL_COURSE_NAME = "Pembangunan Perangkat Lunak"
-ASSIGNMENT_NAME = "Penugasan PPT" 
+KSI_COURSE_NAME = "Keamanan Sistem Informasi"
+ASSIGNMENT_NAME = "Aktivitas Lab Minggu ke 9"
 
 # =======================================================
 
-@given('The Student is on the "Pembangunan Perangkat Lunak (PPL) course" page')
+@given('The Student is on the "Keamanan Sistem Informasi course" page')
 def step_impl_on_course_page(context):
     if "/my/" not in context.driver.current_url:
         context.driver.get(DASHBOARD_URL)
         WebDriverWait(context.driver, 10).until(EC.url_contains("/my/"))
 
     try:
-        course_link_selector = (By.PARTIAL_LINK_TEXT, PPL_COURSE_NAME)
+        course_link_selector = (By.PARTIAL_LINK_TEXT, KSI_COURSE_NAME)
         course_link = WebDriverWait(context.driver, 15).until(
             EC.element_to_be_clickable(course_link_selector)
         )
@@ -37,9 +37,9 @@ def step_impl_on_course_page(context):
             EC.presence_of_element_located((By.CSS_SELECTOR, "ul[data-for='cmlist']"))
         )
         
-        print(f"✅ Berhasil masuk ke halaman '{PPL_COURSE_NAME}' dan konten dimuat.")
+        print(f"✅ Berhasil masuk ke halaman '{KSI_COURSE_NAME}' dan konten dimuat.")
     except Exception as e:
-        raise AssertionError(f"Gagal membuka mata kuliah '{PPL_COURSE_NAME}'. Error: {e}")
+        raise AssertionError(f"Gagal membuka mata kuliah '{KSI_COURSE_NAME}'. Error: {e}")
 
 @when('The Student clicks on a specific "Assignment Title" link')
 def step_impl_click_assignment_link(context):

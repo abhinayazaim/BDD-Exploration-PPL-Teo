@@ -10,6 +10,6 @@ Feature: Open Pembangunan Perangkat Lunak Assignment
     And The Student clicks the "Log in" button
     Then The Student should be redirected to the Hebat system's "Home" page
 
-  Scenario: Successfully Viewing Pembangunan Perangkat Lunak Assignment Details
-    Given The Student is on the "Pembangunan Perangkat Lunak (PPL) course" page
+  Scenario: Successfully Viewing Keamanan Sistem Informasi Assignment Details
+    Given The Student is on the "Keamanan Sistem Informasi course" page
     When The Student clicks on a specific "Assignment Title" link

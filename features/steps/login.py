@@ -6,8 +6,8 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
 # Ubah nim dan password sesuai kebutuhan
-VALID_USERNAME = "xxx"  # GANTI DENGAN NIM ANDA
-VALID_PASSWORD = "xxx" # GANTI DENGAN PASSWORD ANDA
+VALID_USERNAME = "187231022"  # GANTI DENGAN NIM ANDA
+VALID_PASSWORD = "abhi101319" # GANTI DENGAN PASSWORD ANDA
 LOGIN_URL = "https://hebat.elearning.unair.ac.id/login/index.php"
 
 # === PERBAIKAN DI SINI: Tambahkan WebDriverWait ===
